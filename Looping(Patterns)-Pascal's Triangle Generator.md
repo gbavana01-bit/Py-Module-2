@@ -40,7 +40,9 @@ for n in range(rows):
 ```
 
 ## Sample Output
-<img width="583" height="392" alt="image" src="https://github.com/user-attachments/assets/3173646d-7aa0-40f6-b8b7-5f9d86d9ff6c" />
+<img width="928" height="172" alt="Screenshot 2026-12-19 213131" src="https://github.com/user-attachments/assets/5e42bc53-78d9-464c-8b1c-d90a19f7db84" />
+
+
 
 ## Result
 Successfully wrote a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
