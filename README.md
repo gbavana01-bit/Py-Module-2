@@ -113,7 +113,7 @@ for n in range(rows):
 
 ## Sample Output
 
-<img width="583" height="392" alt="image" src="https://github.com/user-attachments/assets/3173646d-7aa0-40f6-b8b7-5f9d86d9ff6c" />
+<img width="928" height="172" alt="Screenshot 2026-12-19 213131" src="https://github.com/user-attachments/assets/f273a7db-c444-493a-8e76-bd6dd4248fde" />
 
 ## Result
 Successfully wrote a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
@@ -149,8 +149,8 @@ else:
     print("The number is not a palindrome.")
 ```
 ## Output
-<img width="436" height="292" alt="image" src="https://github.com/user-attachments/assets/df14742e-bded-4ef7-b266-bebb4ef81f8a" />
-<img width="427" height="287" alt="image" src="https://github.com/user-attachments/assets/0a511faf-596f-4f52-88c8-6da134f12811" />
+
+<img width="931" height="87" alt="image" src="https://github.com/user-attachments/assets/72e5b70c-75ca-4678-ace3-347d83bc5e06" />
 
 ## Result
 Successfully wrote a Python program that checks whether a given number is a **palindrome** using loops.
