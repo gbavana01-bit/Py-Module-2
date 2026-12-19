@@ -40,7 +40,8 @@ def result(a,b):
 print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denominator:"))))
 ```
 ## Output
-<img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/d6adbfa7-595a-437b-88c9-6be30e8f25a9" />
+
+<img width="947" height="122" alt="Screenshot 2026-12-19 212620" src="https://github.com/user-attachments/assets/cca3c548-ca9d-4c07-a9ff-857c199bd982" />
 
 ## Result
 Successfully wrote a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
